@@ -1,0 +1,41 @@
+{"code": "def add ( a , b ) : return a + b", "docstring": "add two numbers and return the sum"}
+{"code": "def subtract ( a , b ) : return a - b", "docstring": "subtract second number from first number"}
+{"code": "def multiply ( a , b ) : return a * b", "docstring": "multiply two numbers and return the product"}
+{"code": "def divide ( a , b ) : return a / b", "docstring": "divide first number by second number"}
+{"code": "def is_even ( n ) : return n % 2 == 0", "docstring": "check whether a number is even"}
+{"code": "def is_odd ( n ) : return n % 2 != 0", "docstring": "check whether a number is odd"}
+{"code": "def factorial ( n ) : if n == 0 : return 1 return n * factorial ( n - 1 )", "docstring": "compute the factorial of a number recursively"}
+{"code": "def fibonacci ( n ) : if n <= 1 : return n return fibonacci ( n - 1 ) + fibonacci ( n - 2 )", "docstring": "compute the nth fibonacci number recursively"}
+{"code": "def reverse_string ( s ) : return s [ : : -1 ]", "docstring": "reverse the given string"}
+{"code": "def is_palindrome ( s ) : return s == s [ : : -1 ]", "docstring": "check whether a string is a palindrome"}
+{"code": "def find_max ( arr ) : return max ( arr )", "docstring": "find the maximum value in a list"}
+{"code": "def find_min ( arr ) : return min ( arr )", "docstring": "find the minimum value in a list"}
+{"code": "def sum_list ( arr ) : return sum ( arr )", "docstring": "calculate the sum of all elements in a list"}
+{"code": "def average ( arr ) : return sum ( arr ) / len ( arr )", "docstring": "calculate the average of a list of numbers"}
+{"code": "def sort_list ( arr ) : return sorted ( arr )", "docstring": "sort a list in ascending order"}
+{"code": "def reverse_list ( arr ) : return arr [ : : -1 ]", "docstring": "reverse the order of elements in a list"}
+{"code": "def count_vowels ( s ) : return sum ( 1 for c in s if c in 'aeiou' )", "docstring": "count the number of vowels in a string"}
+{"code": "def is_prime ( n ) : if n < 2 : return False for i in range ( 2 , n ) : if n % i == 0 : return False return True", "docstring": "check whether a number is prime"}
+{"code": "def gcd ( a , b ) : while b : a , b = b , a % b return a", "docstring": "compute the greatest common divisor of two numbers"}
+{"code": "def lcm ( a , b ) : return a * b // gcd ( a , b )", "docstring": "compute the least common multiple of two numbers"}
+{"code": "def to_upper ( s ) : return s . upper ( )", "docstring": "convert a string to uppercase"}
+{"code": "def to_lower ( s ) : return s . lower ( )", "docstring": "convert a string to lowercase"}
+{"code": "def remove_duplicates ( arr ) : return list ( set ( arr ) )", "docstring": "remove duplicate elements from a list"}
+{"code": "def flatten_list ( nested ) : return [ x for sub in nested for x in sub ]", "docstring": "flatten a nested list into a single list"}
+{"code": "def merge_dicts ( d1 , d2 ) : result = d1 . copy ( ) result . update ( d2 ) return result", "docstring": "merge two dictionaries into one"}
+{"code": "def word_count ( s ) : return len ( s . split ( ) )", "docstring": "count the number of words in a string"}
+{"code": "def char_frequency ( s ) : freq = { } for c in s : freq [ c ] = freq . get ( c , 0 ) + 1 return freq", "docstring": "compute the frequency of each character in a string"}
+{"code": "def binary_search ( arr , target ) : lo , hi = 0 , len ( arr ) - 1 while lo <= hi : mid = ( lo + hi ) // 2 if arr [ mid ] == target : return mid elif arr [ mid ] < target : lo = mid + 1 else : hi = mid - 1 return -1", "docstring": "search for a target value in a sorted list using binary search"}
+{"code": "def linear_search ( arr , target ) : for i , val in enumerate ( arr ) : if val == target : return i return -1", "docstring": "search for a target value in a list using linear search"}
+{"code": "def power ( base , exp ) : return base ** exp", "docstring": "compute base raised to the power of exponent"}
+{"code": "def square ( n ) : return n * n", "docstring": "compute the square of a number"}
+{"code": "def cube ( n ) : return n * n * n", "docstring": "compute the cube of a number"}
+{"code": "def swap ( a , b ) : return b , a", "docstring": "swap the values of two variables"}
+{"code": "def celsius_to_fahrenheit ( c ) : return c * 9 / 5 + 32", "docstring": "convert temperature from celsius to fahrenheit"}
+{"code": "def fahrenheit_to_celsius ( f ) : return ( f - 32 ) * 5 / 9", "docstring": "convert temperature from fahrenheit to celsius"}
+{"code": "def list_to_string ( arr ) : return ' ' . join ( arr )", "docstring": "join a list of strings into a single string"}
+{"code": "def string_to_list ( s ) : return s . split ( )", "docstring": "split a string into a list of words"}
+{"code": "def is_anagram ( s1 , s2 ) : return sorted ( s1 ) == sorted ( s2 )", "docstring": "check whether two strings are anagrams of each other"}
+{"code": "def unique_chars ( s ) : return len ( set ( s ) ) == len ( s )", "docstring": "check whether all characters in a string are unique"}
+{"code": "def sum_digits ( n ) : return sum ( int ( d ) for d in str ( n ) )", "docstring": "compute the sum of digits of a number"}
+{"code": "def reverse_number ( n ) : return int ( str ( n ) [ : : -1 ] )", "docstring": "reverse the digits of a number"}

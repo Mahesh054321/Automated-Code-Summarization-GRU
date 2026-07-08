@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/*.pt
+data/train.jsonl
+data/val.jsonl
+data/test.jsonl
+.venv/
+venv/
+*.egg-info/
+.DS_Store
